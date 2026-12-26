@@ -85,13 +85,7 @@ python3 install.py
 python3 main.py
 ``` 
 
-# 📬 Contact
 
-    Instagram: @hiderox.t
-
-    WhatsApp: +84366433687
-
-    Telegram: @hiderox.t
 
     Email: info@hiderox.com
 
