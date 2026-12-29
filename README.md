@@ -47,6 +47,7 @@ Easily manage Bitcoin (BTC), Ethereum (ETH), Litecoin (LTC), Polygon (POL), USDT
 - ADA
 - Atom
 - BCH
+- Nano (XNO)
 ---
 
 ## 🔐 Security Features

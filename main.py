@@ -98,6 +98,7 @@ def main():
         "12": {"name": "USDT Wallet", "network": "[TRC20] | [ERC20]", "script": "usdt.py"},
         "13": {"name": "XMR Wallet", "network": "Monero [Receive-Only • Linux]", "script": "xmr.py"},
         "14": {"name": "ZEC Wallet", "network": "Zcash [Receive-Only]", "script": "zec.py"},
+        "15": {"name": "XNO Wallet", "network": "Nano [Receive-Only]", "script": "xno.py"},
     }
 
     while True:

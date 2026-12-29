@@ -20,7 +20,8 @@ REQUIREMENTS = [
     "qrcode~=8.2",
     "base58~=2.1.1",
     "pycoin~=0.92.20241201",
-    "pynacl"
+    "pynacl",
+    "bip_utils"
 ]
 
 MONERO_PKG = "monero"
